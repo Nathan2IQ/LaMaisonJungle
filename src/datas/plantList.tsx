@@ -19,11 +19,13 @@ import aloeVera from "../assets/aloeVera.jpeg";
 import echeveria from "../assets/echeveria.jpeg";
 import crassula from "../assets/crassula.jpg";
 
-export const plantList = [
+import type { Plant } from "../types";
+
+export const plantList: Plant[] = [
   {
     name: "monstera",
     category: "classique",
-    id: "1ed",
+    id: 1,
     light: 2,
     water: 3,
     cover: monstera,
@@ -34,7 +36,7 @@ export const plantList = [
   {
     name: "ficus lyrata",
     category: "classique",
-    id: "2ab",
+    id: 2,
     light: 3,
     water: 1,
     cover: lyrata,
@@ -46,7 +48,7 @@ export const plantList = [
   {
     name: "pothos argenté",
     category: "classique",
-    id: "3sd",
+    id: 3,
     light: 1,
     water: 2,
     cover: pothos,
@@ -57,7 +59,7 @@ export const plantList = [
   {
     name: "calathea",
     category: "classique",
-    id: "4kk",
+    id: 4,
     light: 2,
     water: 3,
     cover: calathea,
@@ -68,7 +70,7 @@ export const plantList = [
   {
     name: "olivier",
     category: "extérieur",
-    id: "5pl",
+    id: 5,
     light: 3,
     water: 1,
     cover: olivier,
@@ -80,7 +82,7 @@ export const plantList = [
   {
     name: "cactus",
     category: "plante grasse",
-    id: "8fp",
+    id: 8,
     light: 2,
     water: 1,
     cover: cactus,
@@ -91,7 +93,7 @@ export const plantList = [
   {
     name: "basilique",
     category: "extérieur",
-    id: "7ie",
+    id: 7,
     light: 2,
     water: 3,
     cover: basil,
@@ -102,7 +104,7 @@ export const plantList = [
   {
     name: "succulente",
     category: "plante grasse",
-    id: "9vn",
+    id: 9,
     light: 2,
     water: 1,
     cover: succulent,
@@ -114,7 +116,7 @@ export const plantList = [
   {
     name: "menthe",
     category: "extérieur",
-    id: "6uo",
+    id: 6,
     light: 2,
     water: 2,
     cover: mint,
@@ -125,7 +127,7 @@ export const plantList = [
   {
     name: "orchidée",
     category: "classique",
-    id: "10xy",
+    id: 10,
     light: 2,
     water: 2,
     cover: orchidee,
@@ -136,7 +138,7 @@ export const plantList = [
   {
     name: "aloe vera",
     category: "plante grasse",
-    id: "11ab",
+    id: 11,
     light: 2,
     water: 1,
     cover: aloeVera,
@@ -147,7 +149,7 @@ export const plantList = [
   {
     name: "lavande",
     category: "extérieur",
-    id: "12cd",
+    id: 12,
     light: 3,
     water: 1,
     cover: lavande,
@@ -158,7 +160,7 @@ export const plantList = [
   {
     name: "ficus elastica",
     category: "classique",
-    id: "13ef",
+    id: 13,
     light: 2,
     water: 2,
     cover: ficusElastica,
@@ -169,7 +171,7 @@ export const plantList = [
   {
     name: "echeveria",
     category: "plante grasse",
-    id: "14gh",
+    id: 14,
     light: 3,
     water: 1,
     cover: echeveria,
@@ -180,7 +182,7 @@ export const plantList = [
   {
     name: "romarin",
     category: "extérieur",
-    id: "15ij",
+    id: 15,
     light: 3,
     water: 1,
     cover: romarin,
@@ -191,7 +193,7 @@ export const plantList = [
   {
     name: "philodendron",
     category: "classique",
-    id: "16kl",
+    id: 16,
     light: 1,
     water: 3,
     cover: philodendron,
@@ -202,7 +204,7 @@ export const plantList = [
   {
     name: "crassula",
     category: "plante grasse",
-    id: "17mn",
+    id: 17,
     light: 2,
     water: 1,
     cover: crassula,
@@ -213,7 +215,7 @@ export const plantList = [
   {
     name: "thym",
     category: "extérieur",
-    id: "18op",
+    id: 18,
     light: 3,
     water: 1,
     cover: thym,
@@ -224,7 +226,7 @@ export const plantList = [
   {
     name: "dracaena",
     category: "classique",
-    id: "19qr",
+    id: 19,
     light: 2,
     water: 2,
     cover: dracaena,
@@ -235,7 +237,7 @@ export const plantList = [
   {
     name: "sedum",
     category: "plante grasse",
-    id: "20st",
+    id: 20,
     light: 3,
     water: 1,
     cover: sedum,
