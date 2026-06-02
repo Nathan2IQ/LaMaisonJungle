@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import { useState } from "react";
 import "../../styles/PlantItem.css";
-import type { ButtonClickEvent, Plant } from "../../types/index";
+import type { Plant } from "../../types/index";
 
 interface PlantItemProps extends Plant {
   onAddToCart: () => void;
@@ -10,7 +10,7 @@ interface PlantItemProps extends Plant {
 function PlantItem({ cover, name, price, id, onAddToCart }: PlantItemProps) {
   const [showAnimation, setShowAnimation] = useState(false);
 
-  const handleAddToCart = (e: ButtonClickEvent) => {
+  const handleAddToCart = (e: React.MouseEvent<HTMLButtonElement>) => {
     e.preventDefault();
     onAddToCart();
     setShowAnimation(true);

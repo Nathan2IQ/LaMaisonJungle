@@ -9,9 +9,51 @@ export interface Plant {
   cover: string;
 }
 
-export interface CartItem {
-  plant: Plant;
+export interface CartItem extends Plant {
   amount: number;
 }
 
-export type ButtonClickEvent = React.MouseEvent<HTMLButtonElement>;
+export interface Cart {
+  items: CartItem[];
+}
+
+export interface ShoppingListProps {
+  cart: Cart;
+  addToCart: (item: CartItem) => void;
+}
+
+export interface PaymentResponse {
+  success: boolean;
+  transactionId: string;
+  amount: number;
+  currency: string;
+  status: string;
+  timestamp: string;
+}
+
+export interface PaymentFormProps {
+  amount: number;
+  onSuccess: (result: PaymentResponse) => void;
+  onCancel: () => void;
+}
+
+export interface PaymentFormData {
+  cardNumber: string;
+  expiryDate: string;
+  cvv: string;
+  cardholderName: string;
+}
+
+export interface PaymentData extends PaymentFormData {
+  amount: number;
+}
+
+export interface ValidationResponse {
+  valid: boolean;
+}
+
+export interface CartPageProps {
+  cart: CartItem[];
+  clearCart: () => void;
+  updateQuantity: (plantName: string, newAmount: number) => void;
+}

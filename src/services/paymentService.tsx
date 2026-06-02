@@ -1,5 +1,13 @@
+import type {
+  PaymentData,
+  PaymentResponse,
+  ValidationResponse,
+} from "../types";
+
 export class PaymentService {
-  static async processPayment(paymentData) {
+  static async processPayment(
+    paymentData: PaymentData,
+  ): Promise<PaymentResponse> {
     await new Promise((resolve) => setTimeout(resolve, 2000));
 
     // Simulation d'un paiement réussi ou refusé
@@ -18,12 +26,14 @@ export class PaymentService {
       };
     } else {
       throw new Error(
-        "Paiement refusé. Veuillez vérifier vos informations de paiement."
+        "Paiement refusé. Veuillez vérifier vos informations de paiement.",
       );
     }
   }
 
-  static async validatePaymentMethod(paymentMethod) {
+  static async validatePaymentMethod(
+    paymentMethod: PaymentData,
+  ): Promise<ValidationResponse> {
     await new Promise((resolve) => setTimeout(resolve, 1000));
 
     const isValid =
