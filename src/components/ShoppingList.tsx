@@ -3,9 +3,9 @@ import { plantList } from "../datas/plantList";
 import PlantItem from "./ui/PlantItem";
 import Categories from "./Categories";
 import "../styles/ShoppingList.css";
-import type { CartItem, Plant } from "../types/index";
+import type { ShoppingListProps, Plant } from "../types/index";
 
-function ShoppingList({ addToCart }: { addToCart: (item: CartItem) => void }) {
+function ShoppingList({ addToCart }: ShoppingListProps) {
   const [activeCategory, setActiveCategory] = useState("");
   const categories = plantList.reduce(
     (acc, plant) =>
